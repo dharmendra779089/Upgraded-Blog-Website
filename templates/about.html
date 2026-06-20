@@ -1,0 +1,74 @@
+<!-- Jinja tag to include the shared website header containing navigation bar and styles -->
+{% include "header.html" %}
+
+<!-- Creates the header section for the About page, styled with a background image from static assets -->
+<header
+  class="masthead"
+  style="background-image: url('../static/assets/img/about-bg.jpg')"
+>
+  <!-- Cushions and aligns text contents relative to viewport boundaries with horizontal padding -->
+  <div class="container position-relative px-4 px-lg-5">
+    <!-- Grid layout row container displaying centered column assets -->
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <!-- Configures layout column widths to adjust gracefully based on device breakpoint sizes -->
+      <div class="col-md-10 col-lg-8 col-xl-7">
+        <!-- Wraps the main profile title and subtitle headings -->
+        <div class="page-heading">
+          <!-- Page title header displaying 'About Me' text -->
+          <h1>About Me</h1>
+          <!-- Subheading description displayed beneath the title -->
+          <span class="subheading">This is what I do.</span>
+        <!-- Closes text header grouping wrapper -->
+        </div>
+      <!-- Closes column spacing container -->
+      </div>
+    <!-- Closes grid row container -->
+    </div>
+  <!-- Closes centering relative grid container -->
+  </div>
+<!-- Closes header element -->
+</header>
+<!-- Starts the main document tag containing body blocks with bottom margin style spaces -->
+<main class="mb-4">
+  <!-- Centers content container relative to viewport with spacing padding elements -->
+  <div class="container px-4 px-lg-5">
+    <!-- Grid layout row container aligning nested elements centrally -->
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <!-- Configures column dimensions to center text content boxes -->
+      <div class="col-md-10 col-lg-8 col-xl-7">
+        <!-- Renders the first paragraph of introductory filler content -->
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe
+          nostrum ullam eveniet pariatur voluptates odit, fuga atque ea nobis
+          sit soluta odio, adipisci quas excepturi maxime quae totam ducimus
+          consecetur?
+        <!-- Closes paragraph -->
+        </p>
+        <!-- Renders the second paragraph of details placeholder content -->
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius
+          praesentium recusandae illo eaque architecto error, repellendus iusto
+          reprehenderit, doloribus, minus sunt. Numquam at quae voluptatum in
+          officia voluptas voluptatibus, minus!
+        <!-- Closes paragraph -->
+        </p>
+        <!-- Renders the third paragraph of additional text information -->
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut
+          consequuntur magnam, excepturi aliquid ex itaque esse est vero natus
+          quae optio aperiam soluta voluptatibus corporis atque iste neque sit
+          tempora!
+        <!-- Closes paragraph -->
+        </p>
+      <!-- Closes column container grid -->
+      </div>
+    <!-- Closes row layout container -->
+    </div>
+  <!-- Closes central container layout -->
+  </div>
+<!-- Closes main tag element wrapper -->
+</main>
+
+<!-- Jinja tag to include the shared footer containing social widgets and JavaScript links -->
+{% include "footer.html" %}
+

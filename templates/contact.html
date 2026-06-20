@@ -1,0 +1,134 @@
+<!-- Jinja tag to include the shared website header section containing CSS imports and navigation bar -->
+{% include "header.html" %}
+
+        <!-- Creates the header block for the Contact page, styled with a background image from static assets -->
+        <header class="masthead" style="background-image: url('../static/assets/img/contact-bg.jpg')">
+            <!-- Centers container text using relative positioning with custom responsive horizontal padding -->
+            <div class="container position-relative px-4 px-lg-5">
+                <!-- Directs a grid row that aligns its nested column components centrally inside the container -->
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <!-- Allocates responsive width dimensions targeting various viewport widths -->
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <!-- Wraps the main page title and description headings -->
+                        <div class="page-heading">
+                            <!-- Main header title text 'Contact Me' -->
+                            <h1>Contact Me</h1>
+                            <!-- Subheading description displayed beneath the title -->
+                            <span class="subheading">Have questions? I have answers.</span>
+                        <!-- Closes text header grouping wrapper -->
+                        </div>
+                    <!-- Closes column spacing container -->
+                    </div>
+                <!-- Closes flex grid row container -->
+                </div>
+            <!-- Closes relative container wrapper -->
+            </div>
+        <!-- Closes page header element -->
+        </header>
+        <!-- Starts the main document tag containing body blocks with bottom margin style spaces -->
+        <main class="mb-4">
+            <!-- Centers content container relative to viewport with spacing padding elements -->
+            <div class="container px-4 px-lg-5">
+                <!-- Grid layout row container aligning nested elements centrally -->
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <!-- Configures column dimensions to center text content boxes -->
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <!-- Instructional text prompt for users on how to use the contact form -->
+                        <p>Want to get in touch? Fill out the form below to send me a message and I will get back to you as soon as possible!</p>
+                        <!-- Container box wrapper for the form element with vertical margins -->
+                        <div class="my-5">
+                            <!-- Comment banner marker highlighting SB Forms integration instructions -->
+                            <!-- * * * * * * * * * * * * * * *-->
+                            <!-- * * SB Forms Contact Form * *-->
+                            <!-- * * * * * * * * * * * * * * *-->
+                            <!-- Pre-integrated bootstrap templates solution note -->
+                            <!-- Explanation detailing how to activate contact form via Start Bootstrap API tokens -->
+                            <!-- Developer guidelines link to sign up for forms submission dashboard -->
+                            <!-- Developer endpoint indicator link -->
+                            <!-- Form tag integrating Bootstrap classes, element ID, and data API tokens -->
+                            <form id="contactForm" data-sb-form-api-token="API_TOKEN">
+                                <!-- Floating label form structure wrapping Name input -->
+                                <div class="form-floating">
+                                    <!-- HTML input field for user's Name with control styling classes and validations -->
+                                    <input class="form-control" id="name" type="text" placeholder="Enter your name..." data-sb-validations="required" />
+                                    <!-- Label overlay showing 'Name' text when input is empty -->
+                                    <label for="name">Name</label>
+                                    <!-- Error message container displayed if Name input validation fails -->
+                                    <div class="invalid-feedback" data-sb-feedback="name:required">A name is required.</div>
+                                <!-- Closes floating label wrapper for Name -->
+                                </div>
+                                <!-- Floating label form structure wrapping Email input -->
+                                <div class="form-floating">
+                                    <!-- HTML input field for user's Email address with validation constraints -->
+                                    <input class="form-control" id="email" type="email" placeholder="Enter your email..." data-sb-validations="required,email" />
+                                    <!-- Label overlay showing 'Email address' text -->
+                                    <label for="email">Email address</label>
+                                    <!-- Error message displayed if Email is left empty -->
+                                    <div class="invalid-feedback" data-sb-feedback="email:required">An email is required.</div>
+                                    <!-- Error message displayed if input string format is not a valid email address -->
+                                    <div class="invalid-feedback" data-sb-feedback="email:email">Email is not valid.</div>
+                                <!-- Closes floating label wrapper for Email -->
+                                </div>
+                                <!-- Floating label form structure wrapping Phone input -->
+                                <div class="form-floating">
+                                    <!-- HTML input field for user's Phone Number with validation checks -->
+                                    <input class="form-control" id="phone" type="tel" placeholder="Enter your phone number..." data-sb-validations="required" />
+                                    <!-- Label overlay showing 'Phone Number' text -->
+                                    <label for="phone">Phone Number</label>
+                                    <!-- Error message displayed if Phone input validation fails -->
+                                    <div class="invalid-feedback" data-sb-feedback="phone:required">A phone number is required.</div>
+                                <!-- Closes floating label wrapper for Phone -->
+                                </div>
+                                <!-- Floating label form structure wrapping Message text area -->
+                                <div class="form-floating">
+                                    <!-- Textarea input box for user message with height styles and validations -->
+                                    <textarea class="form-control" id="message" placeholder="Enter your message here..." style="height: 12rem" data-sb-validations="required"></textarea>
+                                    <!-- Label overlay showing 'Message' text -->
+                                    <label for="message">Message</label>
+                                    <!-- Error message displayed if Message box is empty -->
+                                    <div class="invalid-feedback" data-sb-feedback="message:required">A message is required.</div>
+                                <!-- Closes floating label wrapper for Message -->
+                                </div>
+                                <!-- Horizontal line spacing separator element -->
+                                <br />
+                                <!-- Hidden success message layout displayed upon successful message submission -->
+                                <!-- Double dash visual structure separator comment -->
+                                <!-- Inline explanation comment -->
+                                <!-- Inline detail explanation comment -->
+                                <div class="d-none" id="submitSuccessMessage">
+                                    <!-- Centers text element styling with spacing parameters -->
+                                    <div class="text-center mb-3">
+                                        <!-- Highlighted bold notification confirming successful receipt -->
+                                        <div class="fw-bolder">Form submission successful!</div>
+                                        <!-- Follow-up activation instruction line of text -->
+                                        To activate this form, sign up at
+                                        <!-- Break spacing tag line element -->
+                                        <br />
+                                        <!-- Hyperlink link referencing external SB Forms website -->
+                                        <a href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
+                                    <!-- Closes text alignment wrapper -->
+                                    </div>
+                                <!-- Closes success layout view -->
+                                </div>
+                                <!-- Muted layout display container shown if an API/submission error occurs -->
+                                <!-- Double dash visual structure separator comment -->
+                                <!-- Inline explanation comment -->
+                                <!-- Inline detail explanation comment -->
+                                <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
+                                <!-- Submit action button, starting disabled, dynamically toggled by JS validations -->
+                                <button class="btn btn-primary text-uppercase disabled" id="submitButton" type="submit">Send</button>
+                            <!-- Closes contact Form tag -->
+                            </form>
+                        <!-- Closes form wrapper container -->
+                        </div>
+                    <!-- Closes column spacing container -->
+                    </div>
+                <!-- Closes grid row container -->
+                </div>
+            <!-- Closes central container layout -->
+            </div>
+        <!-- Closes main tag element wrapper -->
+        </main>
+
+<!-- Jinja tag to include the shared website footer section containing scripts and social icons -->
+{% include "footer.html" %}

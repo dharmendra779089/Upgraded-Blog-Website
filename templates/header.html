@@ -1,0 +1,62 @@
+<!-- Declares the document type as HTML5 to standardise layout rendering across browsers -->
+<!DOCTYPE html>
+<!-- Specifies English as the primary human language for accessibility and search engines -->
+<html lang="en">
+    <!-- Houses page metadata, stylesheets, and document header configurations -->
+    <head>
+        <!-- Defines the character encoding as UTF-8 to support all symbols and characters -->
+        <meta charset="utf-8" />
+        <!-- Ensures responsive design by adapting layout width to device screen size at 1:1 initial scale -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <!-- Holds a brief summary description of the page for search engine results indexing -->
+        <meta name="description" content="Clean Blog website designed with Bootstrap and Flask" />
+        <!-- Attributes authorship to specify the creator or organization behind the web page -->
+        <meta name="author" content="Start Bootstrap" />
+        <!-- Defines the window/tab title displayed at the top of web browsers -->
+        <title>Clean Blog - Start Bootstrap Theme</title>
+        <!-- Integrates a custom shortcut icon (favicon) using Flask's static routing utility -->
+        <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='assets/favicon.ico') }}" />
+        <!-- Embeds Font Awesome icons library asynchronously for vector icons and logos -->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Retrieves Lora typeface styles from Google Fonts for customized body text presentation -->
+        <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        <!-- Imports Open Sans sans-serif font weights from Google Fonts for custom headings styles -->
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+        <!-- Injects the core stylesheet containing both Bootstrap and theme layouts via Flask static URL -->
+        <link href="{{ url_for('static', filename='css/styles.css') }}" rel="stylesheet" />
+    <!-- Closes the head element block -->
+    </head>
+    <!-- Starts the document body block containing all visible web contents -->
+    <body>
+        <!-- Builds a responsive navigation bar wrapper with specific expansion threshold behavior -->
+        <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
+            <!-- Centers and cushions the nav menu items according to grid breakpoints -->
+            <div class="container px-4 px-lg-5">
+                <!-- Highlights the branding logo/name anchor that returns users back to the index view -->
+                <a class="navbar-brand" href="{{ url_for('get_all_posts') }}">Start Bootstrap</a>
+                <!-- Creates a burger button toggle to display navbar listings on smaller screen dimensions -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    <!-- Text representation within toggle button -->
+                    Menu
+                    <!-- Injects Font Awesome bars icon inside the toggle button -->
+                    <i class="fas fa-bars"></i>
+                <!-- Closes the toggle button block -->
+                </button>
+                <!-- Groups and matches the navbar lists for clean collapse/expand animations -->
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <!-- Structures the list elements aligned to the right-margin with padding constraints -->
+                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
+                        <!-- Navigation menu item list linking users to the Flask Home path -->
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="{{ url_for('get_all_posts') }}">Home</a></li>
+                        <!-- Navigation menu item list linking users to the Flask About path -->
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="{{ url_for('about') }}">About</a></li>
+                        <!-- Navigation menu item list linking users to the Flask Contact page path -->
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="{{ url_for('contact') }}">Contact</a></li>
+                    <!-- Closes navigation unordered list -->
+                    </ul>
+                <!-- Closes menu toggle container -->
+                </div>
+            <!-- Closes navigation content container grid -->
+            </div>
+        <!-- Closes main navigation element -->
+        </nav>

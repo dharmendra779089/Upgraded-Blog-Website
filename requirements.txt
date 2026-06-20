@@ -1,0 +1,4 @@
+# Flask framework version 2.3.2 for creating the web server and handling routing/templates
+Flask==2.3.2
+# Requests library version 2.31.0 for making HTTP/API requests to fetch external blog post JSON data
+Requests==2.31.0

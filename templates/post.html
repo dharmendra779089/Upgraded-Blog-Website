@@ -1,0 +1,57 @@
+<!-- Jinja tag to include the shared website header section containing CSS imports and navigation bar -->
+{% include "header.html" %}
+
+<!-- Creates the header block for the single post view, fetching the specific post's image URL dynamically -->
+<header class="masthead" style="background-image: url('{{ post.image_url }}')">
+    <!-- Sets relative positioning and padding sizes aligned with core grid container layouts -->
+    <div class="container position-relative px-4 px-lg-5">
+        <!-- Directs a grid row that aligns columns centrally inside the post header section -->
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <!-- Allocates responsive layouts targeting desktop, laptop, and tablet viewport sizes -->
+            <div class="col-md-10 col-lg-8 col-xl-7">
+                <!-- Groups the post title, subtitle, and publication metadata section styles -->
+                <div class="post-heading">
+                    <!-- Renders the dynamic title text passed in from the blog post dictionary -->
+                    <h1>{{ post.title }}</h1>
+                    <!-- Displays the dynamic subtitle text passed in from the blog post dictionary -->
+                    <h2 class="subheading">{{ post.subtitle }}</h2>
+                    <!-- Structures the dynamic metadata detail line describing authorship and date details -->
+                    <span class="meta">Posted by
+                        <!-- Dynamic hyperlinked reference targeting author name details -->
+                        <a href="#">{{ post.author }}</a>
+                        <!-- Dynamic publication date parsed from the JSON feed entry -->
+                        on {{ post.date }}
+                    <!-- Closes span tag metadata block -->
+                    </span>
+                <!-- Closes post-heading text wrapper group -->
+                </div>
+            <!-- Closes column spacing container -->
+            </div>
+        <!-- Closes grid row container -->
+        </div>
+    <!-- Closes relative container grid -->
+    </div>
+<!-- Closes post header element -->
+</header>
+
+<!-- Wraps the primary post body content container using an article block tag with bottom margin -->
+<article class="mb-4">
+    <!-- Sets padding coordinates matching the top banner containers layout spacing -->
+    <div class="container px-4 px-lg-5">
+        <!-- Centers the textual content elements inside the viewport grid layouts -->
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <!-- Sizing configurations centering the primary reading paragraphs -->
+            <div class="col-md-10 col-lg-8 col-xl-7">
+                <!-- Injects the dynamic post body content text passed from Flask and closes the paragraph tag -->
+                <p>{{ post.body }}</p>
+            <!-- Closes reading content column wrapper -->
+            </div>
+        <!-- Closes flex grid row container -->
+        </div>
+    <!-- Closes main container layout -->
+    </div>
+<!-- Closes article block element -->
+</article>
+
+<!-- Jinja tag to include the shared footer containing brand symbols and site script files -->
+{% include "footer.html" %}

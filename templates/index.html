@@ -1,0 +1,74 @@
+<!-- Jinja tag to include the shared website header section containing CSS imports and navigation bar -->
+{% include "header.html" %}
+
+        <!-- Creates the header block for the main index page, styled with a background image from a curated URL -->
+        <header class="masthead" style="background-image: url('https://images.unsplash.com/photo-1470092306007-055b6797ca72?ixlib=rb-1.2.1&auto=format&fit=crop&w=668&q=80')">
+            <!-- Centers container text using relative positioning with custom responsive horizontal padding -->
+            <div class="container position-relative px-4 px-lg-5">
+                <!-- Directs a grid row that aligns its nested column components centrally inside the container -->
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <!-- Allocates responsive width dimensions targeting various viewport widths -->
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <!-- Styles a text box to hold the primary site heading and subtitle block -->
+                        <div class="site-heading">
+                            <!-- Renders the main blog title text "Clean Blog" -->
+                            <h1>Clean Blog</h1>
+                            <!-- Displays a secondary descriptive subtitle label underneath the main header title -->
+                            <span class="subheading">A Blog Theme by Start Bootstrap</span>
+                        <!-- Closes site-heading wrapper -->
+                        </div>
+                    <!-- Closes column spacing container -->
+                    </div>
+                <!-- Closes flex grid row container -->
+                </div>
+            <!-- Closes relative container wrapper -->
+            </div>
+        <!-- Closes page header element -->
+        </header>
+        <!-- Starts the main content wrapper layout for rendering list preview entries -->
+        <div class="container px-4 px-lg-5">
+            <!-- Establishes grid positioning to center list previews relative to the viewport -->
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <!-- Allocates proper container sizing widths to fit content elements gracefully -->
+                <div class="col-md-10 col-lg-8 col-xl-7">
+
+                    <!-- Jinja loop statement iterating through the list of posts passed in as all_posts -->
+                    {% for post in all_posts %}
+                    <!-- Holds a single post preview card layout with styling properties -->
+                    <div class="post-preview">
+                        <!-- Dynamic hyperlink directing users to a specific single-post view using post ID -->
+                        <a href="{{ url_for('show_post', index=post.id) }}">
+                            <!-- Injects the title text from the current post iteration -->
+                            <h2 class="post-title">{{ post.title }}</h2>
+                            <!-- Injects the subtitle text from the current post iteration -->
+                            <h3 class="post-subtitle">{{ post.subtitle }}</h3>
+                        <!-- Closes hyperlink tag -->
+                        </a>
+                        <!-- Defines dynamic metadata paragraph details regarding author and publication date -->
+                        <p class="post-meta">
+                            <!-- Static intro prefix text -->
+                            Posted by
+                            <!-- Link referencing author identifier/profile placeholder -->
+                            <a href="#!">{{ post.author }}</a>
+                            <!-- Displays dynamic publication date parsed from the JSON feed entry -->
+                            on {{ post.date }}
+                        <!-- Closes metadata paragraph -->
+                        </p>
+                    <!-- Closes preview wrapper container -->
+                    </div>
+                    <!-- Inserts a margin separation rule line between successive preview items -->
+                    <hr class="my-4" />
+                    <!-- Ends Jinja list iteration block -->
+                    {% endfor %}
+
+                    <!-- Creates a flex layout pagination menu aligning items to the far right side of container -->
+                    <div class="d-flex justify-content-end mb-4"><a class="btn btn-primary text-uppercase" href="#!">Older Posts →</a></div>
+                <!-- Closes column size wrapper -->
+                </div>
+            <!-- Closes row layout container -->
+            </div>
+        <!-- Closes main container layout -->
+        </div>
+
+<!-- Jinja tag to include the shared website footer section containing scripts and social icons -->
+{% include "footer.html" %}

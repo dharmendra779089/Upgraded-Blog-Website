@@ -1,0 +1,79 @@
+        <!-- Creates the page footer element block with a top border style separation -->
+        <footer class="border-top">
+            <!-- Centers and defines padding spaces within the footer container layout -->
+            <div class="container px-4 px-lg-5">
+                <!-- Establishes a flexbox grid row with column offsets to center nested text content -->
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <!-- Configures layout column widths to adjust gracefully based on desktop and mobile viewports -->
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <!-- Groups the social media links in an inline list alignment aligned centrally -->
+                        <ul class="list-inline text-center">
+                            <!-- Declares a social media list item element -->
+                            <li class="list-inline-item">
+                                <!-- Anchor linking to Twitter/X profile placeholder -->
+                                <a href="#!">
+                                    <!-- Groups circle icon and icon glyph using Font Awesome's stack styles -->
+                                    <span class="fa-stack fa-lg">
+                                        <!-- Injects the circular backdrop overlay element with double-size scaling -->
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <!-- Embeds the Twitter vector brand icon in inverse colors centered in the stack -->
+                                        <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+                                    <!-- Closes stack container span -->
+                                    </span>
+                                <!-- Closes social link anchor -->
+                                </a>
+                            <!-- Closes list item element -->
+                            </li>
+                            <!-- Declares a social media list item element -->
+                            <li class="list-inline-item">
+                                <!-- Anchor linking to Facebook page placeholder -->
+                                <a href="#!">
+                                    <!-- Groups circle icon and icon glyph using Font Awesome's stack styles -->
+                                    <span class="fa-stack fa-lg">
+                                        <!-- Injects the circular backdrop overlay element with double-size scaling -->
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <!-- Embeds the Facebook brand icon in inverse colors centered in the stack -->
+                                        <i class="fab fa-facebook-f fa-stack-1x fa-inverse"></i>
+                                    <!-- Closes stack container span -->
+                                    </span>
+                                <!-- Closes social link anchor -->
+                                </a>
+                            <!-- Closes list item element -->
+                            </li>
+                            <!-- Declares a social media list item element -->
+                            <li class="list-inline-item">
+                                <!-- Anchor linking to GitHub profile placeholder -->
+                                <a href="#!">
+                                    <!-- Groups circle icon and icon glyph using Font Awesome's stack styles -->
+                                    <span class="fa-stack fa-lg">
+                                        <!-- Injects the circular backdrop overlay element with double-size scaling -->
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <!-- Embeds the GitHub brand icon in inverse colors centered in the stack -->
+                                        <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                                    <!-- Closes stack container span -->
+                                    </span>
+                                <!-- Closes social link anchor -->
+                                </a>
+                            <!-- Closes list item element -->
+                            </li>
+                        <!-- Closes inline list structure -->
+                        </ul>
+                        <!-- Renders small, muted, italicized text displaying copyright notifications -->
+                        <div class="small text-center text-muted fst-italic">Copyright &copy; Your Website 2026</div>
+                    <!-- Closes column spacing container -->
+                    </div>
+                <!-- Closes flex grid row container -->
+                </div>
+            <!-- Closes centering footer container -->
+            </div>
+        <!-- Closes footer element -->
+        </footer>
+        <!-- Imports external Bootstrap v5.2.3 core Javascript bundle from CDN for page components functionality -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Integrates the local theme scripts file containing custom navigation transitions using Flask static link -->
+        <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+    <!-- Closes body element tag -->
+    </body>
+<!-- Closes main document markup tag -->
+</html>
+
